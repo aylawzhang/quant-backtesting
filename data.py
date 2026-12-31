@@ -19,33 +19,33 @@ data = yf.download(tickers=TICKERS, start=START, auto_adjust=True)
 # 4. INSPECT THE DATA
 # ==========================================
 
-# Display the first 5 rows
-print(data.head(n=5))
-print('\n')
+# # Display the first 5 rows
+# print(data.head(n=5))
+# print('\n')
 
-# Display the last 5 rows
-print(data.tail(n=5))
-print('\n')
+# # Display the last 5 rows
+# print(data.tail(n=5))
+# print('\n')
 
-# Display the dimensions of the dataset
-print(data.shape)
-print('\n')
+# # Display the dimensions of the dataset
+# print(data.shape)
+# print('\n')
 
-# Display the column names
-print(data.columns)
-print('\n')
+# # Display the column names
+# print(data.columns)
+# print('\n')
 
 # ==========================================
 # 5. BASIC DATA INFORMATION
 # ==========================================
 
 # Display the data types of each column
-print(data.dtypes)
-print('\n')
+# print(data.dtypes)
+# print('\n')
 
-# Display basic statistical information about the dataset
-print(data.describe())
-print('\n')
+# # Display basic statistical information about the dataset
+# print(data.describe())
+# print('\n')
 
 # ==========================================
 # 6. DATA VALIDATION
